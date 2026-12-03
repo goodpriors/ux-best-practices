@@ -1,6 +1,6 @@
 # UX best practices for coding agents
 
-A skill that gives your coding agent 170+ UX patterns, the mistakes to look for and the sources behind them. It reviews an app, designs a flow, or fixes the interface code.
+A skill that gives your coding agent 170+ UX patterns, with the rules, what to check and the sources behind them. It reviews an app, designs a flow, or fixes the interface code.
 
 ![A failed save that wipes the form, beside one that keeps the work](assets/failed-save.gif)
 
