@@ -251,10 +251,11 @@ npx skills update ux-best-practices
 npx skills remove ux-best-practices
 
 # Claude Code plugin
+claude plugin marketplace update goodpriors
 claude plugin update ux-best-practices@goodpriors
 claude plugin uninstall ux-best-practices@goodpriors
 
-# Codex plugin: upgrade the marketplace, then add the plugin again
+# Codex plugin
 codex plugin marketplace upgrade goodpriors
 codex plugin remove ux-best-practices@goodpriors
 
