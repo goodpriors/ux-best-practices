@@ -1,0 +1,32 @@
+name: A rule is wrong, out of date or missing
+description: Something the skill says is incorrect, a source changed, or a topic is not covered.
+labels: [rule]
+body:
+  - type: input
+    id: where
+    attributes:
+      label: File and section
+      description: For a missing topic, the file it belongs in.
+      placeholder: references/patterns/forms-and-errors.md, Validation timing
+    validations:
+      required: true
+  - type: textarea
+    id: now
+    attributes:
+      label: What it says now
+      description: Quote the rule, or write "nothing" for a missing topic.
+    validations:
+      required: true
+  - type: textarea
+    id: should
+    attributes:
+      label: What it should say
+    validations:
+      required: true
+  - type: textarea
+    id: source
+    attributes:
+      label: Source
+      description: A link to the standard, design system, platform documentation or study that supports the change.
+    validations:
+      required: true

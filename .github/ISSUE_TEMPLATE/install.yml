@@ -1,0 +1,26 @@
+name: Installing or loading the skill fails
+description: An install command failed, or the agent does not find the skill afterwards.
+labels: [install]
+body:
+  - type: input
+    id: command
+    attributes:
+      label: Command you ran
+      placeholder: npx skills add goodpriors/ux-best-practices
+    validations:
+      required: true
+  - type: input
+    id: agent
+    attributes:
+      label: Agent, its version and your operating system
+      placeholder: Codex CLI 0.173, macOS 15
+    validations:
+      required: true
+  - type: textarea
+    id: output
+    attributes:
+      label: What happened
+      description: Paste the output. Remove anything private first.
+      render: text
+    validations:
+      required: true
