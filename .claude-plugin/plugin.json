@@ -1,0 +1,12 @@
+{
+  "name": "ux-best-practices",
+  "description": "UX rules for coding agents: audits, flow specs, code checks and pattern answers for apps, accessibility (WCAG 2.2 AA), AI features and the tools agents call, each rule with its source.",
+  "author": {
+    "name": "Good Priors",
+    "url": "https://github.com/goodpriors"
+  },
+  "homepage": "https://github.com/goodpriors/ux-best-practices",
+  "repository": "https://github.com/goodpriors/ux-best-practices",
+  "license": "MIT",
+  "keywords": ["ux", "usability", "accessibility", "wcag", "ux-audit", "agent-experience", "mcp"]
+}

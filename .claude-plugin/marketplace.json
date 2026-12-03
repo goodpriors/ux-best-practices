@@ -1,0 +1,15 @@
+{
+  "name": "goodpriors",
+  "description": "Skills from Good Priors",
+  "owner": {
+    "name": "Good Priors",
+    "url": "https://github.com/goodpriors"
+  },
+  "plugins": [
+    {
+      "name": "ux-best-practices",
+      "source": "./",
+      "description": "UX rules for coding agents: audits, flow specs, code checks and pattern answers, each rule with its source."
+    }
+  ]
+}
