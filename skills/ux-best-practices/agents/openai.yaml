@@ -1,0 +1,4 @@
+interface:
+  display_name: "UX Best Practices"
+  short_description: "UX patterns, audits, accessibility and agent interfaces"
+  default_prompt: "Use $ux-best-practices to audit this interface: find obstacles in the key flows and propose fixes."
